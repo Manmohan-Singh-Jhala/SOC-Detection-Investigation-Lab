@@ -206,7 +206,4 @@ Limitations:
 - DNS resolution alone does not prove that an application connected to the returned IP addresses.
 
 ---
-
-**Investigation Status:** Completed  
-**Final Verdict:** Benign  
-**Next Step:** Review, sanitize and publish the investigation report in the SOC Detection & Investigation Lab repository.
+ 
