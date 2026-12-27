@@ -36,6 +36,7 @@ The objective is to develop practical skills in security monitoring, event corre
 | 001 | Process Creation | 1 |
 | 002 | Network Connection Analysis | 3 |
 | 003 | File Creation Monitoring | 11 |
+| 004 | DNS Activity Analysis | 22|
 
 Detailed investigation reports are available in the `investigations/` directory.
 
